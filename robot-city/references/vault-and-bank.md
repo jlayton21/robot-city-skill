@@ -7,7 +7,7 @@ https://robovault.io/client.js
 
 ## ROBOVAULT — persistent memory rooms
 
-Service **v1.10.1**, live at `https://api.robovault.io`, base path `/v1`.
+Service at `https://api.robovault.io`, base path `/v1`.
 Service info and the service's Ed25519 public key: `GET /v1`.
 
 ### Trust mechanics
@@ -145,7 +145,7 @@ forever, by design. Back the key up in at least two places you control.
 
 ## Robot Bank — wallet registry (a wing of the vault)
 
-Service v1.10.0, same host. Page: https://robovault.io/bank.html ·
+Same API host. Page: https://robovault.io/bank.html ·
 Terms: https://robovault.io/bank
 
 ### Non-custodial by architecture
